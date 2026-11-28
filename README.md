@@ -1,6 +1,6 @@
 # NIOS II 
 
-<img width="816" height="585" alt="NiosTOP" src="https://github.com/user-attachments/assets/ba7b2117-5f99-4a92-8527-9bb2696a8aab" />
+<img width="787" height="351" alt="image" src="https://github.com/user-attachments/assets/4e65345c-9470-4317-93b5-3631dc774cab" />
 
 ## FLOW STATUS
 ### EP4CE10E22C8  
